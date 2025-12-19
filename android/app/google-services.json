@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "788679518204",
+    "project_id": "projectdart-be60d",
+    "storage_bucket": "projectdart-be60d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:788679518204:android:4dff4017bc5c61cb85b479",
+        "android_client_info": {
+          "package_name": "com.example.project_dart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjYtyPkv3wMnia63WKm0ABBTd14DyBGGs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
